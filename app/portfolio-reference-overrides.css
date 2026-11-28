@@ -1,0 +1,106 @@
+
+
+/* Reference refinement: compact discipline marks with their real brand colours */
+#skills .skill-reference-panel {
+  padding: 30px 34px;
+  border: 1px solid rgba(66, 57, 44, .15);
+  border-radius: 14px;
+  background: rgba(255,255,255,.46);
+  box-shadow: 0 12px 34px rgba(54,47,36,.045), inset 0 1px rgba(255,255,255,.92);
+}
+#skills .skill-reference-group { padding: 22px 20px 25px; }
+#skills .skill-reference-title {
+  min-height: 0;
+  margin: 0 0 18px;
+  color: #4a453c;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: -.015em;
+}
+#skills .skill-reference-icons { gap: 13px; }
+#skills .skill-orbit { position: relative; display: inline-flex; outline: none; }
+#skills .skill-orbit-icon {
+  position: relative;
+  display: grid;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  color: var(--skill-brand, #766f63);
+  background: linear-gradient(145deg, #fff, #f0eee8);
+  border: 1px solid rgba(62,54,42,.13);
+  border-radius: 50%;
+  box-shadow: 0 2px 3px rgba(45,40,31,.035), 0 6px 13px rgba(45,40,31,.065), inset 0 1px 0 #fff;
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+#skills .skill-orbit-icon::after {
+  position: absolute;
+  inset: -4px;
+  content: "";
+  border: 1px solid color-mix(in srgb, var(--skill-brand, #a85d40) 26%, transparent);
+  border-radius: inherit;
+  opacity: 0;
+  transform: scale(.88);
+  transition: opacity .2s ease, transform .2s ease;
+  pointer-events: none;
+}
+#skills .skill-orbit:hover .skill-orbit-icon,
+#skills .skill-orbit:focus-visible .skill-orbit-icon {
+  transform: translateY(-3px);
+  border-color: color-mix(in srgb, var(--skill-brand, #a85d40) 35%, white);
+  box-shadow: 0 5px 8px rgba(45,40,31,.05), 0 10px 18px rgba(45,40,31,.11), inset 0 1px 0 #fff;
+}
+#skills .skill-orbit:hover .skill-orbit-icon::after,
+#skills .skill-orbit:focus-visible .skill-orbit-icon::after { opacity: 1; transform: scale(1); }
+#skills .skill-orbit-tooltip {
+  position: absolute;
+  z-index: 10;
+  left: 50%;
+  bottom: calc(100% + 10px);
+  padding: 6px 9px;
+  color: #fff;
+  background: #39362f;
+  border: 1px solid rgba(255,255,255,.14);
+  border-radius: 6px;
+  box-shadow: 0 5px 14px rgba(32,29,24,.15);
+  font: 10px var(--font-dm-mono), monospace;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, 4px);
+  transition: opacity .16s ease, transform .16s ease;
+}
+#skills .skill-orbit:hover .skill-orbit-tooltip,
+#skills .skill-orbit:focus-visible .skill-orbit-tooltip { opacity: 1; transform: translate(-50%, 0); }
+
+/* What I do + experience: quiet, aligned editorial rows */
+#services .services-flow-item { padding-top: 25px; }
+#services .services-flow-item h3 { font-size: clamp(18px, 1.7vw, 22px); }
+#services .services-flow-item p { max-width: 310px; }
+#experience .space-y-4 { border-top: 1px solid rgba(48,44,36,.16); }
+#experience .space-y-4 > div {
+  display: grid;
+  grid-template-columns: minmax(190px, .72fr) minmax(0, 1.6fr);
+  column-gap: clamp(24px, 5vw, 76px);
+  padding: 28px 0 30px;
+  border-top: 0;
+  border-bottom: 1px solid rgba(48,44,36,.13);
+  background: transparent !important;
+}
+#experience .space-y-4 > div > div:first-child { margin: 0; }
+#experience .space-y-4 > div > ul { margin: 0; }
+#experience h3 { color: #302d26 !important; font-size: 18px; }
+#experience .space-y-4 > div > div:first-child > div { flex-wrap: wrap; }
+#experience .space-y-4 > div > div:first-child > div span { color: #a85d40 !important; }
+#experience .space-y-4 > div > div:first-child > div span:last-child { color: #817b70 !important; }
+#experience .space-y-4 > div > div:last-child { color: #77736b; }
+#experience .space-y-4 > div > div:last-child span { background: #e9e6de !important; color: #756e62 !important; }
+#experience .space-y-4 > div > div:last-child span:last-child { background: #f5e9e1 !important; color: #a85d40 !important; }
+#experience ul { max-width: 760px; }
+#experience ul li { color: #716d64; }
+#experience ul li > span:first-child { color: #a85d40 !important; }
+@media (max-width: 700px) {
+  #experience .space-y-4 > div { grid-template-columns: 1fr; row-gap: 18px; }
+  #skills .skill-reference-panel { padding: 12px; }
+  #skills .skill-reference-group { padding: 18px 12px; }
+  #skills .skill-orbit-icon { width: 43px; height: 43px; }
+}

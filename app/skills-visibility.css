@@ -1,0 +1,72 @@
+
+/* Ensure every stack group and icon is visibly rendered in the Skills section */
+#skills .skill-reference-panel {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  align-items: stretch;
+  overflow: visible;
+}
+#skills .skill-reference-group {
+  display: flex !important;
+  flex-direction: column;
+  min-width: 0;
+  padding: 22px 20px 24px;
+  border-bottom: 1px solid rgba(48,44,36,.11);
+}
+#skills .skill-reference-group:nth-child(3n + 2),
+#skills .skill-reference-group:nth-child(3n + 3) {
+  border-left: 1px solid rgba(48,44,36,.1);
+}
+#skills .skill-reference-title {
+  display: block !important;
+  min-height: 34px;
+  margin: 0 0 17px;
+  color: #403b32 !important;
+  font-size: 12px;
+  font-weight: 650;
+}
+#skills .skill-reference-icons {
+  display: flex !important;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px !important;
+  min-height: 48px;
+}
+#skills .skill-orbit {
+  display: inline-flex !important;
+  flex: 0 0 auto;
+  width: 48px;
+  height: 48px;
+}
+#skills .skill-orbit-icon {
+  display: grid !important;
+  width: 48px !important;
+  height: 48px !important;
+  flex: 0 0 48px;
+  place-items: center;
+  color: var(--skill-brand, #a85d40) !important;
+}
+#skills .skill-orbit-icon svg {
+  display: block !important;
+  width: 21px;
+  height: 21px;
+  fill: currentColor;
+}
+#skills .skill-orbit-tooltip {
+  visibility: hidden;
+}
+#skills .skill-orbit:hover .skill-orbit-tooltip,
+#skills .skill-orbit:focus-visible .skill-orbit-tooltip {
+  visibility: visible;
+}
+@media (max-width: 760px) {
+  #skills .skill-reference-panel { grid-template-columns: repeat(2, minmax(0,1fr)) !important; }
+  #skills .skill-reference-group:nth-child(3n + 2),
+  #skills .skill-reference-group:nth-child(3n + 3) { border-left: 0; }
+  #skills .skill-reference-group:nth-child(2n) { border-left: 1px solid rgba(48,44,36,.1); }
+}
+@media (max-width: 480px) {
+  #skills .skill-reference-panel { grid-template-columns: 1fr !important; }
+  #skills .skill-reference-group:nth-child(n) { border-left: 0; border-bottom: 1px solid rgba(48,44,36,.1); }
+  #skills .skill-reference-group:last-child { border-bottom: 0; }
+}
