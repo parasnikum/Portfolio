@@ -2,17 +2,6 @@ import type { Config } from "tailwindcss";
 
 const config: Config = {
   content: [
-<<<<<<< HEAD
-    "./pages/**/*.{js,ts,jsx,tsx,mdx}",
-    "./components/**/*.{js,ts,jsx,tsx,mdx}",
-    "./app/**/*.{js,ts,jsx,tsx,mdx}",
-  ],
-  theme: {
-    extend: {
-      colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
-=======
     "./app/**/*.{ts,tsx}",
     "./components/**/*.{ts,tsx}",
     "./lib/**/*.{ts,tsx}",
@@ -56,14 +45,10 @@ const config: Config = {
       },
       transitionTimingFunction: {
         spring: "cubic-bezier(0.16, 1, 0.3, 1)",
->>>>>>> light-theme
       },
     },
   },
   plugins: [],
 };
-<<<<<<< HEAD
-=======
 
->>>>>>> light-theme
 export default config;

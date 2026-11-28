@@ -1,39 +1,12 @@
-<<<<<<< HEAD
-=======
 @import "./portfolio-reference-overrides.css";
 @import "./skills-visibility.css";
 @import "./what-experience-compact.css";
 
->>>>>>> light-theme
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 :root {
-<<<<<<< HEAD
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-}
-
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
-  }
-}
-=======
   color-scheme: dark;
   --page: #101113;
   --surface: #17191c;
@@ -1914,6 +1887,3 @@ body { cursor: auto; }
   .hero-portrait-wrap { max-width: 340px; margin: 0 auto; }
   .hero-portrait { aspect-ratio: 1 / 1.05; }
 }
-
-
->>>>>>> light-theme
